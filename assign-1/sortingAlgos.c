@@ -1,4 +1,4 @@
-// perform bubble sort
+// perform bubble sort, insertion sort and selection sort
 
 #include<stdio.h>
 #include<stdlib.h>
